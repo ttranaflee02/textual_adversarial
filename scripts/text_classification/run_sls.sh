@@ -1,7 +1,8 @@
 #!/bin/bash
 
 DEVICE=0
-DATASET_NAMES=("sst2" "mr" "mrpc" "scitail")
+# DATASET_NAMES=("sst2" "mr" "mrpc" "scitail")
+DATASET_NAMES=("sst2")
 DATASET_CONFIG_NAME="default"
 MODEL_NAME="bert-base-uncased"
 DEFENCE_METHOD="sls"
